@@ -356,6 +356,9 @@
   "act54side": {
     "zh_CN": "月行水上"
   },
+  "act55side": {
+    "zh_CN": "时间啊，向前！"
+  },
   "act5d0": {
     "en_US": "Code of Brawl",
     "ja_JP": "喧騒の掟",
@@ -807,6 +810,9 @@
     "ja_JP": "サリア",
     "zh_CN": "塞雷娅"
   },
+  "dminon": {
+    "zh_CN": "国度"
+  },
   "doberm": {
     "en_US": "Dobermann",
     "ja_JP": "ドーベルマン",
@@ -1170,6 +1176,9 @@
     "en_US": "Jackie",
     "ja_JP": "ジャッキー",
     "zh_CN": "杰克"
+  },
+  "jcinta": {
+    "zh_CN": "嘉辛塔"
   },
   "jesca2": {
     "en_US": "Jessica the Liberated",
@@ -1602,6 +1611,11 @@
     "ja_JP": "フィラエ",
     "zh_CN": "菲莱"
   },
+  "phonor": {
+    "en_US": "PhonoR-0",
+    "ja_JP": "PhonoR-0",
+    "zh_CN": "PhonoR-0"
+  },
   "pianst": {
     "en_US": "Czerny",
     "ja_JP": "ツェルニー",
@@ -1941,6 +1955,11 @@
     "en_US": "Tequila",
     "ja_JP": "テキーラ",
     "zh_CN": "龙舌兰"
+  },
+  "talr": {
+    "en_US": "Figurino",
+    "ja_JP": "フィグリーノ",
+    "zh_CN": "裁度"
   },
   "tanya": {
     "zh_CN": "裂响"
