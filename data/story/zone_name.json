@@ -359,6 +359,9 @@
   "act55side": {
     "zh_CN": "时间啊，向前！"
   },
+  "act56side": {
+    "zh_CN": "星星不愿入睡"
+  },
   "act5d0": {
     "en_US": "Code of Brawl",
     "ja_JP": "喧騒の掟",
@@ -969,9 +972,7 @@
     "zh_CN": "澄闪"
   },
   "ghost": {
-    "en_US": "Specter",
-    "ja_JP": "スペクター",
-    "zh_CN": "幽灵鲨"
+    "zh_CN": "卡尔顿"
   },
   "ghost2": {
     "en_US": "Specter the Unchained",
@@ -1703,6 +1704,9 @@
   },
   "reckpr": {
     "zh_CN": "录武官"
+  },
+  "renatu": {
+    "zh_CN": "初旬"
   },
   "rfalcn": {
     "en_US": "Kestrel",
